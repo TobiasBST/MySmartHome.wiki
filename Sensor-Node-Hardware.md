@@ -18,7 +18,7 @@ https://www.mischianti.org/wp-content/uploads/2021/04/WeMos-D1-mini-esp8266-pino
 ![https://www.mischianti.org/wp-content/uploads/2021/04/WeMos-D1-mini-esp8266-pinout-mischianti.png](https://www.mischianti.org/wp-content/uploads/2021/04/WeMos-D1-mini-esp8266-pinout-mischianti.png)
 
 Detailed Spec and Schematic
-
+https://escapequotes.net/esp8266-wemos-d1-mini-pins-and-diagram/
 https://www.mischianti.org/2021/04/26/wemos-d1-mini-high-resolution-pinout-and-specs/
 
 ![https://www.wemos.cc/en/latest/_static/files/sch_d1_mini_v3.0.0.pdf](https://www.wemos.cc/en/latest/_static/files/sch_d1_mini_v3.0.0.pdf)
