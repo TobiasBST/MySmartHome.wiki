@@ -21,6 +21,8 @@ Detailed Spec and Schematic
 
 https://www.mischianti.org/2021/04/26/wemos-d1-mini-high-resolution-pinout-and-specs/
 
+![https://www.wemos.cc/en/latest/_static/files/sch_d1_mini_v3.0.0.pdf](https://www.wemos.cc/en/latest/_static/files/sch_d1_mini_v3.0.0.pdf)
+
 Don't use Pins on WEMOS D1 Mini
 
 --> Don't use Pins are used by ESP8266 in order to drive it into the programming mode. In case those pins are used, the ESP8266 mode at startup depends on the sensor status or it requires a proper sensor design, so that the pin mode (high/low level) at start up is always properly designed. 
