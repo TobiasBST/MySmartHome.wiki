@@ -1,4 +1,6 @@
 Todo: Power Supply
+WEMOS D1 Mini 3,3V or 4-6V 
+ESP32 DevBoard V1 V4 -- 4 ... ? V
 
 Sensor Nodes
 
