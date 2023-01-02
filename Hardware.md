@@ -8,3 +8,20 @@ https://www.mischianti.org/wp-content/uploads/2021/04/WeMos-D1-mini-esp8266-pino
 
 ![https://www.mischianti.org/wp-content/uploads/2021/04/WeMos-D1-mini-esp8266-pinout-mischianti.png](https://www.mischianti.org/wp-content/uploads/2021/04/WeMos-D1-mini-esp8266-pinout-mischianti.png)
 
+Detailed Spec and Schematic
+
+https://www.mischianti.org/2021/04/26/wemos-d1-mini-high-resolution-pinout-and-specs/
+
+Don't use Pins on WEMOS D1 Mini
+
+--> Don't use Pins are used by ESP8266 in order to drive it into the programming mode. In case those pins are used, the ESP8266 mode at startup depends on the sensor status or it requires a proper sensor design, so that the pin mode (high/low level) at start up is always properly designed. 
+
+--> for Maker purposes it is better to use real generap purpose pin on the ESP
+--> Those pins are: 
+* 
+* 
+* 
+
+Do use pins on WEMOS D1 Mini
+
+TX/RX for IR transmission and reception
