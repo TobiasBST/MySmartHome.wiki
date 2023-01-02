@@ -1,6 +1,10 @@
 Todo: Power Supply
 WEMOS D1 Mini 3,3V or 4-6V 
 ESP32 DevKit V1 V4 -- 4 ... ? V
+
+gpio0=D3 = flash if high at boot
+gpio2=D4 = LED
+GPIO 16 = D0 = deep sleep
 NodeMCU 
 
 https://smarthome-blogger.de/blog/esp32-projekte/esp32-vs-esp8266
