@@ -1,4 +1,4 @@
-
+Todo: Power Supply
 
 Sensor Nodes
 
