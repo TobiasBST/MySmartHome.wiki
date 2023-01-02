@@ -21,6 +21,9 @@ Don't use Pins on WEMOS D1 Mini
 * 
 * 
 * 
+
+https://wolles-elektronikkiste.de/wemos-d1-mini-boards
+
 ![https://wolles-elektronikkiste.de/wp-content/uploads/2020/08/Pinbelegung_D1_Mini.png](https://wolles-elektronikkiste.de/wp-content/uploads/2020/08/Pinbelegung_D1_Mini.png)
 
 Do use pins on WEMOS D1 Mini
