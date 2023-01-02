@@ -16,5 +16,7 @@ https://youtu.be/KJRMjUzlHI8?list=PL3XBzmAj53RnezxZ_uq8YMymURnnLTqZP
 
 Wireguard
 https://youtu.be/7Pe-Cv0tnLs?list=PL3XBzmAj53RnezxZ_uq8YMymURnnLTqZP
-https://youtu.be/7Pe-Cv0tnLs?list=PL3XBzmAj53RnezxZ_uq8YMymURnnLTqZP
-https://youtu.be/7Pe-Cv0tnLs?list=PL3XBzmAj53RnezxZ_uq8YMymURnnLTqZP
+
+Links
+--> Discord https://discord.com/channels/638610460567928832/638610461109256194
+@paraphraser @sensoriot
