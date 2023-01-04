@@ -11,8 +11,8 @@
 >>- Resol Interface
 >- Actuators
 >>- Gosund SP112 (ONEPLUG)
->- Power Supply
->- Data Loop and Artificial Intelligence 
+- Power Supply
+- Data Loop and Artificial Intelligence 
 - MISC
 >- Signal processing
 >- Networking and Wifi
