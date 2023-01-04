@@ -1,0 +1,1 @@
+![https://cdn.weka-fachmedien.de/thumbs/media_uploads/images/1469633267-280-worzk6dyu.jpg.1280x0.png](https://cdn.weka-fachmedien.de/thumbs/media_uploads/images/1469633267-280-worzk6dyu.jpg.1280x0.png)
