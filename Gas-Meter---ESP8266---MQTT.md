@@ -1,5 +1,6 @@
 Introduction
 - Gasmeter magnetic pulse based counter
+- Reed Contact
 - ESP8266
 - WIFI 
 - MQTT
