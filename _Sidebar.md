@@ -9,8 +9,10 @@
 >>- Water Meter
 >>- Vissmann Interface
 >>- Resol Interface
+>>- Window Sensor
 >- Actuators
 >>- Gosund SP112 (ONEPLUG)
+>>- Displaying
 - Power Supply
 - Data Loop and Artificial Intelligence 
 - MISC
