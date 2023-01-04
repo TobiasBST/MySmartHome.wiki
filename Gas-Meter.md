@@ -1,3 +1,11 @@
+Introduction
+- Gasmeter magnetic pulse based counter
+- ESP8266
+- WIFI 
+- MQTT
+- Conversion of m^3 to kWh
+- safety relevance
+
 Hardware
 - Sensor Node 
 - Reed-Contact embedded in FIMO
@@ -16,6 +24,7 @@ Filter Desing
 - Filter design
 
 Links
+- 
 
 References
-
+- 
