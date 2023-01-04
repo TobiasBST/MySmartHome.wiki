@@ -1,3 +1,5 @@
+SW 
+
 Backupable Home Server
 https://youtu.be/a6mjt8tWUws
 
@@ -24,3 +26,6 @@ Links
 ![Video](https://youtu.be/IGB2eRvhvB0?list=PL3XBzmAj53Rlu3Byy_GkqG6b-nwEpWku0)
 
 
+HW
+
+--
