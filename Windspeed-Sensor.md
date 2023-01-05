@@ -14,3 +14,7 @@ Filter Desing
 - Min / Max windspeed
 - Filter parameters
 - Filter design
+
+
+https://www.bujarra.com/usando-un-anemometro-con-raspberry-pi/?lang=de
+
