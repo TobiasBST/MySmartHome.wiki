@@ -1,6 +1,9 @@
 IoTStack https://sensorsiot.github.io/IOTstack/
 https://github.com/Paraphraser/PiBuilder
 https://github.com/Paraphraser/IOTstackBackup
+
+https://gist.github.com/Paraphraser/c9db25d131dd4c09848ffb353b69038f#2-change-node
+
 Mossquito
 Node red
 Influx DB
