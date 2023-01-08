@@ -12,6 +12,7 @@ Measurement Equipment
 >>- Vissmann Interface
 >>- Resol Interface
 >>- Window Sensor
+>>-Growatt PV Inverter
 >- Actuators
 >>- Gosund SP112 (ONEPLUG)
 >>- Displaying
